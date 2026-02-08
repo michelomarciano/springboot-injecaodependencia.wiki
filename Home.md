@@ -7,15 +7,20 @@
 
 
 ```
+### Primary
+* uando existem múltiplos beans do mesmo tipo, o Spring não sabe qual deve injetar, gerando uma ambiguidade.
+Para resolver isso, precisamos indicar ao Spring qual bean deve ter prioridade, e isso pode ser feito usando a anotação @Primary.
+
 ### Configuration
-* [@Configuration](https://github.com/michelomarciano/springboot-injecaodependencia/blob/main/src/main/java/br/com/springboot/injecaodependencia/config/AlgaConfig.java) - É um componente do Spring com objetivo de servir para configuracao dos Beans é usado quando a classe não não é de minha propriedade, quando precisa configurar o ciclo de vida
+* [@Configuration](https://github.com/michelomarciano/springboot-injecaodependencia/blob/main/src/main/java/br/com/springboot/injecaodependencia/config/AlgaConfig.java) - É um componente do Spring cujo objetivo é configurar a criação e o comportamento dos beans.
+Ele é utilizado principalmente quando a classe não é de nossa propriedade ou quando precisamos controlar o ciclo de vida do bean, como inicialização e destruição.
 
 ### Autowired 
-* [@Autowired](https://github.com/michelomarciano/springboot-injecaodependencia/blob/main/src/main/java/br/com/springboot/injecaodependencia/service/AtivacaoClienteService.java)- É responsável por definir onde o spring devera injetar uma dependencia, geralmente isso acontence quando a classe tem mais de um construtor e o spring não sabe onde deve injetar a dependencia, isso pode ser feito em um construtor, atributo de classe 
-* [@Autowired(required=false)](https://github.com/michelomarciano/springboot-injecaodependencia/blob/main/src/main/java/br/com/springboot/injecaodependencia/service/AtivacaoClienteService.java) - Com esse parametro diz que se tiver uma dependencia pode injetar mas caso não tenha ignore 
+* [@Autowired](https://github.com/michelomarciano/springboot-injecaodependencia/blob/main/src/main/java/br/com/springboot/injecaodependencia/service/AtivacaoClienteService.java)- É responsável por definir como e onde o Spring deve injetar uma dependência.Geralmente é utilizado quando a classe possui mais de um construtor, e o Spring não consegue determinar automaticamente qual deve ser usado para a injeção. A injeção pode ser feita por construtor ou diretamente em um atributo da classe
+* [@Autowired(required=false)](https://github.com/michelomarciano/springboot-injecaodependencia/blob/main/src/main/java/br/com/springboot/injecaodependencia/service/AtivacaoClienteService.java) - Esse parâmetro indica que, caso a dependência exista, ela deve ser injetada; caso contrário, a injeção será ignorada, sem gerar erro.
 
 # Bean
-O Spring Context é responsável por fazer a injeção de dependencias, quando inicializamos uma aplicacao Spring oIoC Container começa a instanciar os Beans que ele deve gerenciar, o Bean é o nome dado para objetos gerenciados pelo container do Spring, um Bean pode ser injetado em outros Beans que são gerenciados pelo container do spring, o container de inversão de controle do Spring é representado pela interface chamada aplication-context
+O Spring Context é responsável por realizar a injeção de dependências. Quando uma aplicação Spring é inicializada, o IoC Container começa a instanciar e gerenciar os beans da aplicação. Bean é o nome dado aos objetos que são criandos e gerenciados pelo container do Spring. Esses beans podem ser injetados em outros beans, desde que todos estejam sob o gerenciamento do container. O container de Inversão de Controle do Spring é representado principalmente pela interface ApplicationContext.
 
 # Dependencias
 ```
