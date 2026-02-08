@@ -5,7 +5,7 @@
 @Componente - Diz para o Spring que a classe deve ser gerenciada por ele.
 @SpringBootApplicacation - Responsavel por realizar o scan dos pacotes e ver quais classes serão gerenciadas por ele
 @Configuration - É um componente do Spring com objetivo de servir para configuracao dos Beans
-@Aurowired - É responsável por definir qual construtor ou atributo será injetado, isso só é necessário quando temos mais de um construtor na classe  
+@Aurowired - É responsável por definir onde o spring devera injetar uma dependencia, isso pode ser feito em um construtor, atributo de classe  
 ```
 # Bean
 O Spring Context é responsável por fazer a injeção de dependencias, quando inicializamos uma aplicacao Spring oIoC Container começa a instanciar os Beans que ele deve gerenciar, o Bean é o nome dado para objetos gerenciados pelo container do Spring, um Bean pode ser injetado em outros Beans que são gerenciados pelo container do spring, o container de inversão de controle do Spring é representado pela interface chamada aplication-context
