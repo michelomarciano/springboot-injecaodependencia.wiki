@@ -8,7 +8,7 @@
 
 ```
 ### Autowired 
-* [@Autowired](https://github.com/michelomarciano/springboot-injecaodependencia/blob/main/src/main/java/br/com/springboot/injecaodependencia/service/AtivacaoClienteService.java)- É responsável por definir onde o spring devera injetar uma dependencia, isso pode ser feito em um construtor, atributo de classe 
+* [@Autowired](https://github.com/michelomarciano/springboot-injecaodependencia/blob/main/src/main/java/br/com/springboot/injecaodependencia/service/AtivacaoClienteService.java)- É responsável por definir onde o spring devera injetar uma dependencia, geralmente isso acontence quando a classe tem mais de um construtor e o spring não sabe onde deve injetar a dependencia, isso pode ser feito em um construtor, atributo de classe 
 * [@Autowired(required=false)](https://github.com/michelomarciano/springboot-injecaodependencia/blob/main/src/main/java/br/com/springboot/injecaodependencia/service/AtivacaoClienteService.java) - Com esse parametro diz que se tiver uma dependencia pode injetar mas caso não tenha ignore 
 
 # Bean
