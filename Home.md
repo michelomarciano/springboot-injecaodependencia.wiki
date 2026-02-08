@@ -8,7 +8,7 @@
 
 ```
 ### Primary
-* uando existem múltiplos beans do mesmo tipo, o Spring não sabe qual deve injetar, gerando uma ambiguidade.
+* [@Primary](https://github.com/michelomarciano/springboot-injecaodependencia/blob/main/src/main/java/br/com/springboot/injecaodependencia/notificacao/NotificadorSMS.java) Quando existem múltiplos beans do mesmo tipo, o Spring não sabe qual deve injetar, gerando uma ambiguidade.
 Para resolver isso, precisamos indicar ao Spring qual bean deve ter prioridade, e isso pode ser feito usando a anotação @Primary.
 
 ### Configuration
