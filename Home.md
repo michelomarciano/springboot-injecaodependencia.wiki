@@ -7,8 +7,8 @@
 
 
 ```
-# Configuration
-[@Configuration](https://github.com/michelomarciano/springboot-injecaodependencia/blob/main/src/main/java/br/com/springboot/injecaodependencia/config/AlgaConfig.java) - É um componente do Spring com objetivo de servir para configuracao dos Beans é usado quando a classe não não é de minha propriedade, quando precisa configurar o ciclo de vida
+### Configuration
+* [@Configuration](https://github.com/michelomarciano/springboot-injecaodependencia/blob/main/src/main/java/br/com/springboot/injecaodependencia/config/AlgaConfig.java) - É um componente do Spring com objetivo de servir para configuracao dos Beans é usado quando a classe não não é de minha propriedade, quando precisa configurar o ciclo de vida
 
 ### Autowired 
 * [@Autowired](https://github.com/michelomarciano/springboot-injecaodependencia/blob/main/src/main/java/br/com/springboot/injecaodependencia/service/AtivacaoClienteService.java)- É responsável por definir onde o spring devera injetar uma dependencia, geralmente isso acontence quando a classe tem mais de um construtor e o spring não sabe onde deve injetar a dependencia, isso pode ser feito em um construtor, atributo de classe 
