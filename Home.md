@@ -11,6 +11,10 @@
 * [@Primary](https://github.com/michelomarciano/springboot-injecaodependencia/blob/main/src/main/java/br/com/springboot/injecaodependencia/notificacao/NotificadorSMS.java) Quando existem múltiplos beans do mesmo tipo, o Spring não sabe qual deve injetar, gerando uma ambiguidade.
 Para resolver isso, precisamos indicar ao Spring qual bean deve ter prioridade, e isso pode ser feito usando a anotação @Primary.
 
+### Qualifier
+* [@Qualifier](https://github.com/michelomarciano/springboot-injecaodependencia/blob/main/src/main/java/br/com/springboot/injecaodependencia/service/AtivacaoClienteService.java)
+Use @Qualifier quando houver mais de um bean do mesmo tipo no contexto do Spring e você precisar escolher explicitamente qual bean deve ser injetado em um ponto específico.
+
 ### Configuration
 * [@Configuration](https://github.com/michelomarciano/springboot-injecaodependencia/blob/main/src/main/java/br/com/springboot/injecaodependencia/config/AlgaConfig.java) - É um componente do Spring cujo objetivo é configurar a criação e o comportamento dos beans.
 Ele é utilizado principalmente quando a classe não é de nossa propriedade ou quando precisamos controlar o ciclo de vida do bean, como inicialização e destruição.
